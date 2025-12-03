@@ -1,0 +1,119 @@
+!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🍂 Herbst-Farben, Licht und Klang</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <h1 class="text-center my-4">🍂 Herbst-Farben, Licht und Klang</h1>
+  <p1 class="text-center my-10">Schöne herbstbilder</p1>
+
+
+  <div class="container">
+    <div id="herbstKarussell" class="carousel slide carousel-fade w-75 mx-auto" data-bs-ride="carousel">
+
+      <!-- Indikatoren -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#herbstKarussell" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#herbstKarussell" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#herbstKarussell" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#herbstKarussell" data-bs-slide-to="3"></button>
+        <button type="button" data-bs-target="#herbstKarussell" data-bs-slide-to="4"></button>
+        <button type="button" data-bs-target="#herbstKarussell" data-bs-slide-to="5"></button>
+        <button type="button" data-bs-target="#herbstKarussell" data-bs-slide-to="6"></button>
+      </div>
+    
+      <!-- Karussell-Bilder -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src=Bilder/1.avif" class="d-block w-100">
+          <div class="carousel-caption d-none d-md-block">
+          <h5>Entspannte stimmung</h5>
+          <p>Natur</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="Bilder/2.avif" class="d-block w-100">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Frische Priese</h5>
+            <p>Zelt</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+          <img src="Bilder/3.avif" class="d-block w-100">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Toller Look</h5>
+            <p>Hose</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+          <img src="Bilder/4.avif" class="d-block w-100">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Topfpflanze</h5>
+            <p>Natur</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+          <img src="Bilder/5.avif" class="d-block w-100">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Ruighes klima </h5>
+            <p>entspannung</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+          <img src="Bilder/6.avif" class="d-block w-100">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>noch mal ein wald</h5>
+            <p>Natur</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+          <img src="Bilder/7.avif" class="d-block w-100">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Nachmittags fahrt</h5>
+            <p>Brücke</p>
+            </div>
+        </div>        
+      </div>
+    
+      <!-- Pfeile -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#herbstKarussell" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#herbstKarussell" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    
+    </div>
+  </div>
+  <audio id="herbstMusik" loop>
+    <source src="bensound-takingcare.mp3" type="audio/mpeg">
+  </audio>
+  
+  <div class="text-center my-4">
+    <button id="musicButton" class="btn btn-warning">🎵 Musik starten</button>
+  </div>
+  <script>
+    const btn = document.getElementById("musicButton");
+    const audio = document.getElementById("herbstMusik");
+    
+    btn.addEventListener("click", () => {
+      if (audio.paused) {
+        audio.volume = 0.5;
+        audio.play();
+        btn.textContent = "⏸️ Musik pausieren";
+      } else {
+        audio.pause();
+        btn.textContent = "🎵 Musik starten";
+      }
+    });
+    </script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
